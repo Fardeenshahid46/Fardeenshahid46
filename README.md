@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # 💫 About Me:
-👨‍💻 Python Developer passionate about Data Science, Machine Learning & AI<br><br>🧩 I love building custom ML models and turning raw data into actionable insights<br><br>⚡ Skilled in Streamlit for interactive automation apps and data dashboards<br><br>📊 Experienced in Power BI & advanced data visualization<br><br>🔭 Currently working on MLOps for ML Operations using FastAPI,Docker etc.<br><br>🌱 Always exploring the latest in Deep Learning and AI-powered solutions<br><br>🤝 Open to collaborations in AI, Data Science, and Automation projects
+👨‍💻 FullStack Developer passionate about Data Science,Web and Mobile App Development, Machine Learning & AI<br><br>🧩 I love building custom ML models and turning raw data into actionable insights<br><br>⚡ Skilled in Streamlit for interactive automation apps and data dashboards<br><br>📊 Experienced in Power BI & advanced data visualization<br><br>🔭 Currently working on MLOps for ML Operations using FastAPI,Docker etc.<br><br>🌱 Always exploring the latest in Deep Learning and AI-powered solutions<br><br>🤝 Open to collaborations in AI, Data Science, and Automation projects
 
 
 ## 🌐 Socials:
